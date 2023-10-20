@@ -28,4 +28,4 @@ Grab your popcorn, dim the lights, and prepare for a cinematic adventure like no
 - ## Press on **Give Feedback** for us to evaluate the predictions better:
 <img src="https://github.com/MadhurDixit13/MovieRecommender/assets/94620639/cf283490-396f-4f7d-a374-fc1206a34d1b" alt="drawing" width="400"/>
 <br>
-* Users can also take another go by clicking on _Take another attempt_ at the movie recommender to get more recommendations on their preferred choices!
+* Users can also take another go by clicking on Take another attempt at the movie recommender to get more recommendations on their preferred choices!
